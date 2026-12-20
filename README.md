@@ -1,4 +1,6 @@
-# 赛博鱼缸 LC3 制作资料
+# 赛博鱼缸制作资料
+
+[官网组装教程](https://www.cubee.chat/site/docs/aquarium/hardware/) · [烧录与配网](https://www.cubee.chat/site/docs/aquarium/quick-start/)
 
 适用于 ESP32-S3 SuperMini 插拔版、1.54 英寸 ST7789V 屏和 25.4 mm 分光棱镜。请从下表下载所需附件。GitHub 自动生成的 Source code 压缩包只包含仓库说明。
 
